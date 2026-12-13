@@ -1,7 +1,7 @@
 
 # 👋 Hello, I'm Ameer Hamza
 
-### 🛡️ Cybersecurity Professional | Penetration Tester | Red Team Analyst
+### Cybersecurity Professional | Penetration Tester | Red Team Analyst
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ameer-hamza-a8b45b34a" target="_blank">
@@ -123,10 +123,10 @@ I'm focused on developing practical skills in vulnerability discovery, web appli
 I'm always interested in connecting with cybersecurity professionals, discussing security topics, and exploring opportunities to learn and collaborate.
 
 <p align="left">
-  <a href="https://www.linkedin.com/" target="_blank">
+  <a href="https://www.linkedin.com/in/ameer-hamza-a8b45b34a" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:25F-CBT-27@students.uettaxila.edu.pk">
     <img src="https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
